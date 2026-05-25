@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+langgraph
+langchain
+langchain-google-genai
+pymupdf
+python-multipart
+pydantic
+pandas
+openpyxl
