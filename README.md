@@ -1,6 +1,6 @@
 # Multi-Agent VC Investment Committee
 
-AI Milan is an advanced, automated Venture Capital Investment Committee platform. Powered by **FastAPI**, **LangGraph**, and the **Gemini API**, it processes pitch decks (PDF format), coordinates a debate between specialized AI investment agents, and generates a structured, high-conviction investment recommendation.
+AI investor is an advanced, automated Venture Capital Investment Committee platform. Powered by **FastAPI**, **LangGraph**, and the **Gemini API**, it processes pitch decks (PDF format), coordinates a debate between specialized AI investment agents, and generates a structured, high-conviction investment recommendation.
 
 The platform provides a sleek, premium dark-mode dashboard built in **React + Vite** that displays real-time agent execution feeds, debates, rebuttal arguments, specialist deep-dives, and final partner decisions.
 
